@@ -1,0 +1,20 @@
+services:
+  sdl_lab1_db:
+    build: ./db
+    environment:
+      POSTGRES_PASSWORD: root
+    ports:
+      - "5432:5432"
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+  sdl_lab1_app:
+    build: ./app
+    depends_on:
+      - sdl_lab1_db
+    stdin_open: true
+    tty: true
+
+volumes:
+  dbdata:
+

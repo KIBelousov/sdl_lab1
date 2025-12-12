@@ -1,0 +1,5 @@
+{
+  "host": "sdl_lab1_db",
+  "port": 5432,
+  "dbname": "lab1"
+}
